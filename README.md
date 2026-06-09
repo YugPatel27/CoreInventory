@@ -35,9 +35,11 @@ CoreInventory is a PHP-based inventory management application built for small wa
 
 1. Clone the repository into your web server root.
 2. Start Apache and MySQL using XAMPP.
-3. Create a database named `mobile_inventory` or update `pages/db.php` to match your environment.
-4. Import `pages/mobile_inventory.sql` into MySQL.
-5. Open the project in your browser, for example:
+<img width="1904" height="942" alt="image" src="https://github.com/user-attachments/assets/d667f849-c181-4713-83b9-a086a8625a48" />
+
+4. Create a database named `mobile_inventory` or update `pages/db.php` to match your environment.
+5. Import `pages/mobile_inventory.sql` into MySQL.
+6. Open the project in your browser, for example:
    - `http://localhost/odoo_project/pages/login.php`
 
 ### Database environment
